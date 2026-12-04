@@ -64,4 +64,4 @@ Steps 7 to 10 write new results that are reported in the paper only after they h
 written after the baseline analyses and are marked as such in the paper.
 
 ## Citation
-See `CITATION.cff`. Archive DOI: TODO (Zenodo).
+See `CITATION.cff`.
