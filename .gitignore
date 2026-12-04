@@ -1,0 +1,15 @@
+# datasets and trained models are NOT committed (size and licences); see README "Data"
+tomato_dataset/
+PlantDoc*/
+PlantVillage*/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.keras
+*.h5
+outputs/
+outputs_v2/
+analysis_out/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,9 @@
+# Versions of the post-hoc analyses reported in the paper (CPU-only Windows machine).
+# The Colab training session's versions were NOT recorded; for new runs add the output of `pip freeze` as requirements-lock.txt.
+tensorflow==2.21.0          # bundles Keras 3.15.1 in the analysed environment
+scikit-learn==1.9.1
+numpy==2.4.6
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+pillow>=10.0
