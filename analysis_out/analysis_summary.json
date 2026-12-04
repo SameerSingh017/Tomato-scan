@@ -1,0 +1,124 @@
+{
+  "versions": {
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6"
+  },
+  "device": [
+    "CPU"
+  ],
+  "vgg16": {
+    "correct": 2625,
+    "accuracy": 0.9636563876651982,
+    "val_accuracy": 0.9629221732745962,
+    "val_loss": 0.11948783695697784,
+    "params_total": 14848586,
+    "file_size_mb": 117.2,
+    "fn": {
+      "Bacterial spot": 1,
+      "Early blight": 31,
+      "Late blight": 13,
+      "Leaf Mold": 5,
+      "Septoria leaf spot": 9,
+      "Spider mites Two-spotted": 8,
+      "Target Spot": 13,
+      "Tomato Yellow Leaf Curl ": 16,
+      "Tomato mosaic virus": 1,
+      "healthy": 2
+    },
+    "fp": {
+      "Bacterial spot": 17,
+      "Early blight": 2,
+      "Late blight": 12,
+      "Leaf Mold": 3,
+      "Septoria leaf spot": 7,
+      "Spider mites Two-spotted": 19,
+      "Target Spot": 28,
+      "Tomato Yellow Leaf Curl ": 2,
+      "Tomato mosaic virus": 1,
+      "healthy": 8
+    },
+    "largest_confusions": [
+      "Early blight -> Late blight: 11",
+      "Tomato Yellow Leaf Curl  -> Spider mites Two-spotted: 10",
+      "Early blight -> Target Spot: 9",
+      "Spider mites Two-spotted -> Target Spot: 8",
+      "Septoria leaf spot -> Target Spot: 5",
+      "Tomato Yellow Leaf Curl  -> Bacterial spot: 4",
+      "Target Spot -> Spider mites Two-spotted: 4",
+      "Late blight -> healthy: 4"
+    ],
+    "latency_ms_batch1": NaN,
+    "latency_ms_per_image_batch32": NaN,
+    "trainable_params": {
+      "head_only": 133898,
+      "finetune_baseline": 7213322,
+      "finetune_stages": 13113098
+    }
+  },
+  "resnet50": {
+    "correct": 2550,
+    "accuracy": 0.9361233480176211,
+    "val_accuracy": 0.934287812041116,
+    "val_loss": 0.19939669966697693,
+    "params_total": 24114826,
+    "file_size_mb": 216.8,
+    "fn": {
+      "Bacterial spot": 20,
+      "Early blight": 31,
+      "Late blight": 9,
+      "Leaf Mold": 4,
+      "Septoria leaf spot": 10,
+      "Spider mites Two-spotted": 29,
+      "Target Spot": 33,
+      "Tomato Yellow Leaf Curl ": 37,
+      "Tomato mosaic virus": 1,
+      "healthy": 0
+    },
+    "fp": {
+      "Bacterial spot": 3,
+      "Early blight": 4,
+      "Late blight": 24,
+      "Leaf Mold": 6,
+      "Septoria leaf spot": 3,
+      "Spider mites Two-spotted": 35,
+      "Target Spot": 40,
+      "Tomato Yellow Leaf Curl ": 3,
+      "Tomato mosaic virus": 2,
+      "healthy": 54
+    },
+    "largest_confusions": [
+      "Target Spot -> healthy: 30",
+      "Tomato Yellow Leaf Curl  -> Spider mites Two-spotted: 26",
+      "Spider mites Two-spotted -> healthy: 19",
+      "Early blight -> Late blight: 15",
+      "Bacterial spot -> Target Spot: 15",
+      "Early blight -> Target Spot: 9",
+      "Spider mites Two-spotted -> Target Spot: 8",
+      "Tomato Yellow Leaf Curl  -> Target Spot: 3"
+    ],
+    "latency_ms_batch1": NaN,
+    "latency_ms_per_image_batch32": NaN,
+    "trainable_params": {
+      "head_only": 527114,
+      "finetune_baseline": 14955786,
+      "finetune_stages": 22568714
+    }
+  },
+  "paired": {
+    "only_first_correct": 119,
+    "only_second_correct": 44,
+    "mcnemar_p": 3.618093320163726e-09,
+    "acc_diff": 0.02753303964757714,
+    "acc_ci": [
+      0.018355359765051427,
+      0.03671071953010274
+    ],
+    "f1_diff": 0.02828467269216084,
+    "f1_ci": [
+      0.01705281508600177,
+      0.039514845164174736
+    ]
+  }
+}
