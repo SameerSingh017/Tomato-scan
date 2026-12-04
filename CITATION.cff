@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this code or the released lists and predictions, please cite the paper and this archive."
 title: "Code, split manifests and per-image predictions for: Laboratory-to-Field Generalization of VGG16 and ResNet50 for Tomato Leaf Disease Detection"
 version: 1.0.0
-date-released: "TODO-YYYY-MM-DD"          # set on release day
+date-released: "TODO-2026-12-04" 
 license: MIT
-repository-code: "TODO https://github.com/<user>/<repo>"
+repository-code: "TODO https://github.com/SameerSingh017/Tomato-scan"
 authors:
   - family-names: Ali
     given-names: Shabir
@@ -12,4 +12,4 @@ authors:
     given-names: Sameer
   - family-names: Yadav
     given-names: Nishant
-# After the Zenodo archive exists, add:  doi: 10.5281/zenodo.XXXXXXX
+
