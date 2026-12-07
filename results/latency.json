@@ -1,0 +1,21 @@
+{
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "tensorflow": "2.21.0",
+  "gpus": [],
+  "models": {
+    "vgg16": {
+      "params": 14848586,
+      "float32_MB": 59.4,
+      "file_MB": 117.2,
+      "ms_per_image_batch1": 369.24,
+      "ms_per_image_batch32": 110.73
+    },
+    "resnet50": {
+      "params": 24114826,
+      "float32_MB": 96.5,
+      "file_MB": 216.8,
+      "ms_per_image_batch1": 323.64,
+      "ms_per_image_batch32": 284.57
+    }
+  }
+}

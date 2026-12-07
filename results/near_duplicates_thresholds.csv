@@ -1,0 +1,33 @@
+model,threshold,criterion,flagged,kept,accuracy,macro_f1
+vgg16,0,any class,4,2720,0.9636,0.9552
+vgg16,0,same class only,4,2720,0.9636,0.9552
+vgg16,1,any class,9,2715,0.9639,0.9557
+vgg16,1,same class only,6,2718,0.9636,0.9552
+vgg16,2,any class,24,2700,0.9637,0.9556
+vgg16,2,same class only,14,2710,0.9635,0.9551
+vgg16,3,any class,90,2634,0.9636,0.9553
+vgg16,3,same class only,52,2672,0.9633,0.955
+vgg16,4,any class,253,2471,0.9636,0.9557
+vgg16,4,same class only,133,2591,0.9626,0.9546
+vgg16,5,any class,499,2225,0.9636,0.9554
+vgg16,5,same class only,238,2486,0.9618,0.9541
+vgg16,6,any class,835,1889,0.9666,0.9573
+vgg16,6,same class only,364,2360,0.9614,0.954
+vgg16,8,any class,1595,1129,0.9601,0.9419
+vgg16,8,same class only,616,2108,0.9578,0.9519
+resnet50,0,any class,4,2720,0.936,0.9268
+resnet50,0,same class only,4,2720,0.936,0.9268
+resnet50,1,any class,9,2715,0.9363,0.9273
+resnet50,1,same class only,6,2718,0.936,0.9268
+resnet50,2,any class,24,2700,0.9367,0.9277
+resnet50,2,same class only,14,2710,0.9358,0.9267
+resnet50,3,any class,90,2634,0.9366,0.9277
+resnet50,3,same class only,52,2672,0.936,0.927
+resnet50,4,any class,253,2471,0.9357,0.9271
+resnet50,4,same class only,133,2591,0.9348,0.9264
+resnet50,5,any class,499,2225,0.9357,0.9268
+resnet50,5,same class only,238,2486,0.9344,0.9263
+resnet50,6,any class,835,1889,0.9359,0.9229
+resnet50,6,same class only,364,2360,0.9335,0.9249
+resnet50,8,any class,1595,1129,0.9389,0.9126
+resnet50,8,same class only,616,2108,0.9312,0.9234

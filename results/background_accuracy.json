@@ -1,0 +1,12 @@
+{
+  "vgg16": {
+    "original": 0.9456066945606695,
+    "segmented (black background)": 0.301255230125523,
+    "leaf on grey 124": 0.36506276150627615
+  },
+  "resnet50": {
+    "original": 0.9194560669456067,
+    "segmented (black background)": 0.14435146443514643,
+    "leaf on grey 124": 0.5188284518828452
+  }
+}
