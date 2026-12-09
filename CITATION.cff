@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this code or the released lists and predictions, please cite the paper and this archive."
-title: "Code, split manifests and per-image predictions for: Laboratory-to-Field Generalization of VGG16 and ResNet50 for Tomato Leaf Disease Detection"
-version: 1.0.0
-date-released: "TODO-2026-12-04" 
+message: "If you use this code, the released lists and predictions, or the trained weights, please cite the paper and the Zenodo archives."
+title: "Code, split manifests and per-image predictions for: Background Sensitivity and a Field Check of VGG16 and ResNet50 Trained on PlantVillage Tomato Leaves"
+version: v1.1.0
+date-released: "2026-12-07"
 license: MIT
-repository-code: "TODO https://github.com/SameerSingh017/Tomato-scan"
+doi: 10.5281/zenodo.24917468
+repository-code: "https://github.com/SameerSingh017/Tomato-scan"
 authors:
   - family-names: Ali
     given-names: Shabir
@@ -12,6 +13,15 @@ authors:
     given-names: Sameer
   - family-names: Yadav
     given-names: Nishant
-
-DOI: "https://doi.org/10.5281/zenodo.24820894"
-
+references:
+  - type: dataset
+    title: "Trained float32 weights of VGG16 and ResNet50 for tomato leaf disease classification"
+    doi: 10.5281/zenodo.24917757
+    license: CC-BY-4.0
+    authors:
+      - family-names: Ali
+        given-names: Shabir
+      - family-names: Singh
+        given-names: Sameer
+      - family-names: Yadav
+        given-names: Nishant
