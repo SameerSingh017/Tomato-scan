@@ -69,7 +69,8 @@ near-duplicates found by hash or embedding searches changes the accuracy by at m
 | Tables XII, XIII (variants), Fig. 5 | `near_duplicates_v2.py` | `results/near_duplicates_v2.csv`, `results/near_duplicates_thresholds.csv` |
 | Tables XIV, XV | `background_analysis.py --per_class 100` | `results/background_accuracy.json`, `results/gradcam_offleaf.csv` |
 | Tables VI, XVI, XVII | `field_eval_v2.py` | `results/field_files_whole.csv`, `results/field_predictions_*_whole.csv`, `results/field_confusion_*_whole.csv`, `results/plantdoc_class_mapping.csv` |
-| Table XVIII | `latency.py` (times), Colab training log (training minutes) | `results/latency.json` |
+| Table XVIII | `latency.py` (times, mean/SD/median/IQR of 30 timed calls; `results/latency.json` is the earlier session), Colab training log (training minutes) | `analysis_out/latency_v2.json` |
+| Section IV-G (black-background count) | `count_black_backgrounds_corrected.py` | `analysis_out/black_background_summary.json`, `analysis_out/black_background_test_images.csv` |
  
 `results/test_predictions_seed42.csv` lets you recompute every baseline table without running a model.
  
