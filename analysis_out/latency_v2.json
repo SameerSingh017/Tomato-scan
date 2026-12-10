@@ -1,0 +1,90 @@
+{
+  "processor": "AMD Ryzen 5 5600H with Radeon Graphics",
+  "tensorflow": "2.21.0",
+  "gpus": [],
+  "intra_op_threads": "default",
+  "inter_op_threads": "default",
+  "runs": 30,
+  "warmup": 5,
+  "memory_at_start": {
+    "available_MB": 836,
+    "total_MB": 7884,
+    "process_rss_MB": 367
+  },
+  "models": {
+    "vgg16": {
+      "batch1": {
+        "mean": 189.0,
+        "sd": 16.22,
+        "median": 190.03,
+        "iqr": [
+          177.1,
+          196.52
+        ],
+        "min": 163.88,
+        "max": 236.92,
+        "memory_after": {
+          "available_MB": 835,
+          "total_MB": 7884,
+          "process_rss_MB": 605
+        }
+      },
+      "batch32": {
+        "mean": 90.74,
+        "sd": 7.53,
+        "median": 89.64,
+        "iqr": [
+          85.43,
+          95.12
+        ],
+        "min": 81.15,
+        "max": 113.1,
+        "memory_after": {
+          "available_MB": 593,
+          "total_MB": 7884,
+          "process_rss_MB": 2098
+        }
+      },
+      "params": 14848586,
+      "float32_MB": 59.4,
+      "file_MB": 117.2
+    },
+    "resnet50": {
+      "batch1": {
+        "mean": 375.77,
+        "sd": 45.48,
+        "median": 377.24,
+        "iqr": [
+          348.81,
+          395.03
+        ],
+        "min": 277.08,
+        "max": 517.85,
+        "memory_after": {
+          "available_MB": 708,
+          "total_MB": 7884,
+          "process_rss_MB": 458
+        }
+      },
+      "batch32": {
+        "mean": 398.98,
+        "sd": 46.02,
+        "median": 406.28,
+        "iqr": [
+          362.06,
+          418.39
+        ],
+        "min": 326.84,
+        "max": 497.23,
+        "memory_after": {
+          "available_MB": 127,
+          "total_MB": 7884,
+          "process_rss_MB": 139
+        }
+      },
+      "params": 24114826,
+      "float32_MB": 96.5,
+      "file_MB": 216.8
+    }
+  }
+}
