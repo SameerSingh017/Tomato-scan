@@ -4,7 +4,7 @@ title: "Code, split manifests and per-image predictions for: Background Sensitiv
 version: v1.1.1
 date-released: "2026-12-10"
 license: MIT
-doi: 10.5281/zenodo.24917468
+doi: 10.5281/zenodo.25049793
 repository-code: "https://github.com/SameerSingh017/Tomato-scan"
 authors:
   - family-names: Ali
