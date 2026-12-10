@@ -1,0 +1,120 @@
+{
+  "split_seed": 42,
+  "per_class": 100,
+  "subset_selection": "Matched segmented counterparts only; up to per_class images per class; NumPy default_rng(0); same logic as background_analysis.py.",
+  "criterion": {
+    "resize": "224x224",
+    "frame_pixels": 8,
+    "dark_threshold_exclusive": 25,
+    "required_dark_border_fraction": 0.95
+  },
+  "test_images": 2724,
+  "matched_segmented_images": 2724,
+  "background_subset_images": 956,
+  "black_background_all_test": 31,
+  "black_background_in_subset": 13,
+  "sensitivity_full_test": {
+    "0.50": 31,
+    "0.80": 31,
+    "0.90": 31,
+    "0.95": 31,
+    "0.99": 24,
+    "1.00": 19
+  },
+  "class_counts": {
+    "Bacterial spot": {
+      "all_test": 319,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Early blight": {
+      "all_test": 150,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Late blight": {
+      "all_test": 286,
+      "black_background_all_test": 31,
+      "background_subset": 100,
+      "black_background_in_subset": 13
+    },
+    "Leaf Mold": {
+      "all_test": 143,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Septoria leaf spot": {
+      "all_test": 265,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Spider mites Two-spotted spider mite": {
+      "all_test": 252,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Target Spot": {
+      "all_test": 211,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Tomato Yellow Leaf Curl Virus": {
+      "all_test": 804,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    },
+    "Tomato mosaic virus": {
+      "all_test": 56,
+      "black_background_all_test": 0,
+      "background_subset": 56,
+      "black_background_in_subset": 0
+    },
+    "healthy": {
+      "all_test": 238,
+      "black_background_all_test": 0,
+      "background_subset": 100,
+      "black_background_in_subset": 0
+    }
+  },
+  "prediction_accuracy": {
+    "vgg16": {
+      "full_test": {
+        "black_n": 31,
+        "black_correct": 31,
+        "black_accuracy": 1.0,
+        "other_n": 2693,
+        "other_accuracy": 0.9632380245079837
+      },
+      "background_subset": {
+        "black_n": 13,
+        "black_correct": 13,
+        "black_accuracy": 1.0,
+        "other_n": 943,
+        "other_accuracy": 0.9448568398727466
+      }
+    },
+    "resnet50": {
+      "full_test": {
+        "black_n": 31,
+        "black_correct": 31,
+        "black_accuracy": 1.0,
+        "other_n": 2693,
+        "other_accuracy": 0.935388043074638
+      },
+      "background_subset": {
+        "black_n": 13,
+        "black_correct": 13,
+        "black_accuracy": 1.0,
+        "other_n": 943,
+        "other_accuracy": 0.9183457051961824
+      }
+    }
+  }
+}
