@@ -14,7 +14,7 @@ near-duplicates between train and test, sensitivity to the image background, and
  
 | What | Where |
 |---|---|
-| This code, release **v1.1.0** (used by the paper) | Zenodo version DOI [10.5281/zenodo.24917468](https://doi.org/10.5281/zenodo.24917468) |
+| This code, release **v1.1.1** (used by the paper) | Zenodo version DOI [10.5281/zenodo.24917468](https://doi.org/10.5281/zenodo.24917468) |
 | All versions of the code archive (concept DOI) | [10.5281/zenodo.24820057](https://doi.org/10.5281/zenodo.24820057) |
 | Trained float32 weights of both models (CC BY 4.0) | [10.5281/zenodo.24917757](https://doi.org/10.5281/zenodo.24917757) |
  
