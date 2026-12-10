@@ -71,6 +71,7 @@ near-duplicates found by hash or embedding searches changes the accuracy by at m
 | Tables VI, XVI, XVII | `field_eval_v2.py` | `results/field_files_whole.csv`, `results/field_predictions_*_whole.csv`, `results/field_confusion_*_whole.csv`, `results/plantdoc_class_mapping.csv` |
 | Table XVIII | `latency.py` (times, mean/SD/median/IQR of 30 timed calls; `results/latency.json` is the earlier session), Colab training log (training minutes) | `analysis_out/latency_v2.json` |
 | Section IV-G (black-background count) | `count_black_backgrounds_corrected.py` | `analysis_out/black_background_summary.json`, `analysis_out/black_background_test_images.csv` |
+| `count_black_backgrounds_corrected.py` | colour test images that already have a black background (border criterion) |
  
 `results/test_predictions_seed42.csv` lets you recompute every baseline table without running a model.
  
